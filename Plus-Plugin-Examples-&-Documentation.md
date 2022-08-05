@@ -1,6 +1,6 @@
 Welcome to the PlusEMU wiki!
 
-Generally; API interfaces that have a `Singleton` or `Scoped` attribute are automatically scanned in your plugins and don't require manual registration to the service collection. Interfaces without these attributes are implemented and provided by the emulator and can be injected in your own services. However you can override these interfaces as you see fit.
+Generally; API interfaces that have a `[Singleton]` or `[Scoped]` attribute are automatically scanned in your plugins and don't require manual registration to the service collection. Interfaces without these attributes are implemented and provided by the emulator and can be injected in your own services. However you can override these interfaces as you see fit.
 
 As it should be easy to share source code of plugins, we recommend you reference the emulator dll through the `PLUS_EMULATOR_HOME` environment variable in your `.csproj` file. This environment variable is automatically set and updated once you build the emulator from sources.
 
